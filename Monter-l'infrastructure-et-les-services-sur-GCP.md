@@ -30,7 +30,7 @@ Pour entrer dans l'environnement fraichement créé, on exécute la commande sui
 On pourra maintenant construire nos services grâce au Helm du prochain chapitre
 
 
-# Créer les services
+# Déployer les services avec Helm
 ## Installer Helm
 ### Sur Windows
 **Prérequis : Cholotey installé**
