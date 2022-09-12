@@ -1,9 +1,10 @@
-# Installer le SDK GCP
+# Monter l'infrastructure
+## Installer le SDK GCP
 Dans un premier temps, il faut pouvoir utiliser les commandes GCP grâce au SDK. Pour cela, l'installer selon votre système d'exploitation sur ce lien : 
 
 [Installer le SDK GCP](https://cloud.google.com/sdk/docs/install)
 
-# Se connecter à GCP
+## Se connecter à GCP
 Il faut ensuite se connecter à votre espace sur Google Cloud Platform. Pour cela, dans votre espace faire la commande :
 
 `gcloud init`
@@ -11,7 +12,7 @@ Il faut ensuite se connecter à votre espace sur Google Cloud Platform. Pour cel
 Un lien apparaîtra qu'il faudra copier sur notre navigateur web pour s'authentifier, et sélectionner le projet.
 
 
-# Terraform
+## Monter le cluster grâce à Terraform
 
 Pour monter l'infrastructure, donc le Cluster GKE avec 3 noeuds, 1 vpc et un subnet, on apply le gke.tf : 
 
@@ -27,3 +28,31 @@ Pour entrer dans l'environnement fraichement créé, on exécute la commande sui
 `gcloud container clusters get-credentials implicaction-gke --zone europe-west1-c --project practical-bebop-360908`
 
 On pourra maintenant construire nos services grâce au Helm du prochain chapitre
+
+
+# Créer les services
+## Installer Helm
+### Sur Windows
+Prérequis : Cholotey installé
+
+Lancer la commande suivante : 
+
+`choco install kubernetes-helm`
+
+### Sur Linux
+Lancer le script suivant : 
+
+`curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3`
+`chmod 700 get_helm.sh`
+`./get_helm.sh`
+
+## Créer les services
+### Sur Windows
+`cd Deployment`
+
+`helm install implicaction -f .\implicaction\values.implicaction.yaml implicaction`
+
+### Sur Linux
+`cd Deployment`
+
+`helm install implicaction -f /implicaction/values.implicaction.yaml implicaction`
