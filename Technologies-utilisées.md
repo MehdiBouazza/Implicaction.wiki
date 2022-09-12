@@ -28,3 +28,5 @@ Google Kubernetes Engine est un système de gestion et d'orchestration pour les 
 ## **Terraform**  
 Logiciel d'infrastructure as code. Cet outil permet d'automatiser la construction des ressources d'une infrastructure comme un réseau, des machines virtuelles, un groupe de sécurité ou une base de données tout cela via des fichiers YAML.
 
+## **GitHub Actions**  
+Outil CI/CD directement intégré a GitHub. Permet de créer des procédures automatisées, composées de plusieurs étapes.
