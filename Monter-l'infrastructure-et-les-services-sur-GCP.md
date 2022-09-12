@@ -58,3 +58,10 @@ Lancer le script suivant :
 `cd Deployment`
 
 `helm install implicaction -f /implicaction/values.implicaction.yaml implicaction`
+
+
+
+## Vérifier le bon fonctionnement des services
+Avec la commande `kubectl get pods` , on va pouvoir vérifier si les services sont bien montés et fonctionnels.
+
+![image](https://user-images.githubusercontent.com/72068303/189753873-519207f6-3ae1-4ae5-9b34-e0811e941988.png)
