@@ -8,7 +8,8 @@ Il faut ensuite se connecter à votre espace sur Google Cloud Platform. Pour cel
 
 `gcloud init`
 
-On est maintenant connecté avec notre compte GCP sur le projet selectionné.
+Un lien apparaîtra qu'il faudra copier sur notre navigateur web pour s'authentifier, et sélectionner le projet.
+
 
 # Terraform
 
