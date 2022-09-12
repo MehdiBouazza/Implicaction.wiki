@@ -16,7 +16,7 @@ Conteneur permettant d'émuler un environnement AWS sur une infrastructure local
 **Docker**  
 Plateforme permettant de lancer certaines applications dans des conteneurs logiciels.  
 
-*Kubernetes**  
+**Kubernetes**  
 Plateforme permettant d'automatiser le déploiement, la montée en charge et la mise en œuvre de conteneurs d'application sur des clusters de serveurs.  
 
 **GKE**  
