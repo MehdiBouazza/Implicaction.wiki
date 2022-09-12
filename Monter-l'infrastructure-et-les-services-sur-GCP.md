@@ -33,7 +33,7 @@ On pourra maintenant construire nos services grâce au Helm du prochain chapitre
 # Déployer les services avec Helm
 ## Installer Helm
 ### Sur Windows
-**Prérequis : Cholotey installé**
+**Prérequis : [Chocolatey](https://chocolatey.org/install) installé**
 
 Lancer la commande suivante : 
 
