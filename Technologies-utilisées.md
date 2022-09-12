@@ -20,7 +20,7 @@ Plateforme permettant de lancer certaines applications dans des conteneurs logic
 Plateforme permettant d'automatiser le déploiement, la montée en charge et la mise en œuvre de conteneurs d'application sur des clusters de serveurs.  
 
 ## **Helm**  
-Helm (gouvernail en français) est le gestionnaire de packages pour Kubernetes. Le rôle principal de Helm est de permettre de définir, d’installer et de mettre à jour des applications Kubernetes complexes.
+Helm est le gestionnaire de packages pour Kubernetes. Le rôle principal de Helm est de permettre de définir, d’installer et de mettre à jour des applications Kubernetes complexes.
 
 ## **GKE**  
 Google Kubernetes Engine est un système de gestion et d'orchestration pour les conteneurs Docker exécutés dans les services de cloud public de Google. GKE est fondé sur Kubernetes.  
