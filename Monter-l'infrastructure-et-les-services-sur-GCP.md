@@ -33,7 +33,7 @@ On pourra maintenant construire nos services grâce au Helm du prochain chapitre
 # Créer les services
 ## Installer Helm
 ### Sur Windows
-Prérequis : Cholotey installé
+**Prérequis : Cholotey installé**
 
 Lancer la commande suivante : 
 
@@ -43,7 +43,9 @@ Lancer la commande suivante :
 Lancer le script suivant : 
 
 `curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3`
+
 `chmod 700 get_helm.sh`
+
 `./get_helm.sh`
 
 ## Créer les services
