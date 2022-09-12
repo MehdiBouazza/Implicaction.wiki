@@ -14,7 +14,7 @@ Un lien apparaîtra qu'il faudra copier sur notre navigateur web pour s'authenti
 
 ## Monter le cluster grâce à Terraform
 
-Pour monter l'infrastructure, donc le Cluster GKE avec 3 noeuds, 1 vpc et un subnet, on apply le gke.tf : 
+Pour monter l'infrastructure, donc le Cluster GKE avec 3 noeuds, 1 vpc et 1 subnet, on apply le gke.tf : 
 
 `cd terraform/provision-gke-cluster`
 
